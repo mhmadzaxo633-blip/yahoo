@@ -1,0 +1,8 @@
+{
+  "name": "Lumina Rooms",
+  "description": "A sophisticated collaborative space where users can create private rooms, join global discussions, and interact with AI-powered host assistants to facilitate brainstorming and social connection.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
